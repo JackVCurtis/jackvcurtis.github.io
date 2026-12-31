@@ -26,4 +26,4 @@ Important stuff is the hard bucket. It is impossible to know in advance which de
 
 Everything about this is ridiculous but software has always been ridiculous. The ridicule rate is certainly going up though, and I don't know when this exponential will sigmoid. Maybe some organization somewhere will trust a robot with the absolute worst Important decision imaginable and it all goes up in smoke. Maybe they crack ellyptical curve cryptography and you can't make payments over the Internet anymore. Maybe the economists are right and we get more software made by fewer engineers who make even more money than they did before the robots. I dunno. You don't either. The people who think they know are wrong and should be mocked.
 
-Anyway, Happy New Year.
+Happy New Year.
